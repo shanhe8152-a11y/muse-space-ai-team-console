@@ -1,0 +1,13 @@
+{
+  "description": "一个 AI 团队工作台控制台，展示多位 AI 队友的在线状态、职责和当前任务，并提供任务板来派活和跟踪进度。",
+  "entry": "client/dist/index.html",
+  "name": "AI 团队控制台",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "ai-tuan-dui-kong-zhi-tai",
+  "targets": [
+    "mobile",
+    "desktop",
+    "widget"
+  ]
+}
